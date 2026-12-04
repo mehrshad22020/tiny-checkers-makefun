@@ -1,5 +1,9 @@
 # tiny-checkers — a 4 KB checkers engine
 
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/mehrshad22020/tiny-checkers-makefun/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/mehrshad22020/tiny-checkers-makefun/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
 An 8x8 English draughts engine in a single `main.py` (3,419 bytes, Python 3.13
 standard library only), written for the make.fun `tiny-checkers-01-run-20261201`
 competition. It talks to the house env at `MAKEFUN_ENV_URL` (`POST /game`,
